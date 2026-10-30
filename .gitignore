@@ -1,0 +1,12 @@
+data/raw/
+data/transit.npz
+data/runs/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+env/
+*.py[cod]
+.DS_Store
+.coverage
+htmlcov/
