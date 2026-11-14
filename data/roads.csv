@@ -1,0 +1,116 @@
+outer,inner,lanes,expressway,counter,road
+PULK,MODS,3,1,-,Trasa Mostu Polnocnego
+MODS,MODP,3,0,-,Modlinska
+MODP,ZER,3,0,3351,Modlinska
+ZER,WISG,5,1,4351,Most Grota-Roweckiego
+ZER,STAR,3,0,5301,Jagiellonska
+LAB,ZER,4,1,-,S8
+MARK,LAB,4,1,1353,S8 Torunska
+MARK,RADL,3,0,-,Radzyminska
+RADL,RADT,2,0,-,Radzyminska
+RADT,WILE,3,0,3354,al. Solidarnosci
+LAB,KONW,2,0,-,Glebocka
+KONW,ZABA,2,0,5303,Sw. Wincentego
+KONW,REMB,2,0,-,Kondratowicza
+REMB,ZABA,2,0,5302,Odrowaza
+ZABA,STAR,3,0,-,Starzynskiego
+STAR,WGDA,3,0,4352,Most Gdanski
+STAR,WILE,2,0,-,Jagiellonska
+WILE,BANK,2,0,4303,Most Slasko-Dabrowski
+TARZ,WILE,3,0,2315,Targowa
+WASZ,TARZ,2,0,-,al. Zieleniecka
+WIAT,TARZ,2,0,5305,Grochowska
+TARZ,WSWI,2,0,4304,Most Swietokrzyski
+WIAT,WASZ,2,0,5306,al. Waszyngtona
+WASZ,GAUL,2,0,4305,Most Poniatowskiego
+WALZ,WASZ,2,0,-,Wal Miedzeszynski
+GMAR,WIAT,2,0,-,Grochowska
+OSTR,WIAT,2,0,-,Wiatraczna
+OSTR,WALZ,3,1,5307,al. Stanow Zjednoczonych
+PLOW,OSTR,3,0,-,Ostrobramska
+GMAR,PLOW,4,0,3307,Plowiecka
+MARZ,GMAR,3,0,3306,Marsa
+PLOW,WALS,3,1,-,Trasa Siekierkowska
+WALZ,WISL,4,1,4356,Most Lazienkowski
+WALS,WALZ,3,0,3358,Wal Miedzeszynski
+WALS,CZEW,4,1,4307,Most Siekierkowski
+CZEW,CZEG,3,0,3359,Czerniakowska
+CZEG,WISL,4,0,5310,Czerniakowska
+WIL,CZEW,3,0,-,Powsinska
+CZEW,SOBW,4,0,3310,al. Witosa
+WIL,SOBW,2,0,3312,al. Wilanowska
+SOBW,DOLN,4,0,-,Dolina Sluzewiecka
+SOBW,BELG,3,0,3311,Sobieskiego
+DOLN,PULD,4,0,3379,Dolina Sluzewiecka
+ROSP,DOLN,3,0,5342,Rosola
+KENP,DOLN,2,0,5391,al. KEN
+ROSP,KENP,2,0,-,Plaskowickiej
+KENP,PULP,2,0,5347,Plaskowickiej-Pileckiego
+PULP,PULD,3,0,-,Pulawska
+CZEG,BELG,2,0,-,Gagarina
+BELG,PULG,2,0,-,Goworka
+BELG,GAUL,2,0,5311,Al. Ujazdowskie
+PULW,PULG,3,0,3314,Pulawska
+PULG,DMOW,3,0,5315,Warynskiego-Marszalkowska
+PULD,PULW,3,0,-,Pulawska
+PULW,NIEA,4,0,5316,al. Niepodleglosci
+MARW,PULW,2,0,-,Domaniewska
+PULD,MARW,3,0,3365,Rzymowskiego
+ZWIH,MARW,4,0,3366,Marynarska
+NIEA,CHAL,3,0,-,Chalubinskiego
+NIEA,WISL,4,1,-,Trasa Lazienkowska
+ZWIW,NIEA,4,1,5368,Wawelska
+GROW,ZWIW,4,0,-,Wawelska
+ZWIH,ZWIW,3,0,3317,Zwirki i Wigury
+GROH,ZWIH,3,0,-,Hynka
+GROH,GROW,4,0,3318,Grojecka
+JERL,GROH,2,0,-,Lopuszanska
+GROW,ZAWI,2,0,-,Grojecka
+ZESL,GROW,3,0,-,Bitwy Warszawskiej
+JERL,ZESL,5,0,3369,Al. Jerozolimskie
+ZESL,ZAWI,4,0,-,Al. Jerozolimskie
+KASP,ZESL,4,1,2352,al. Prymasa Tysiaclecia
+JERL,POLP,2,0,2301,Dzwigowa
+ZAWI,CHAL,4,0,-,Al. Jerozolimskie
+ZAWI,DASZ,3,0,2303,Towarowa
+KASP,DASZ,3,0,5373,Prosta
+KASP,GORP,4,1,-,al. Prymasa Tysiaclecia
+POLP,KASP,3,0,3370,Polczynska
+POLP,GORW,2,0,-,Powstancow Slaskich
+POLL,POLP,3,0,-,Polczynska
+POLL,GORL,2,0,2369,Lazurowa
+GORL,GORW,2,0,-,Gorczewska
+GORW,GORP,2,0,-,Gorczewska
+RADP,GORW,3,0,3331,Powstancow Slaskich
+RADP,POWA,2,0,3372,Dywizjonu 303
+GORP,POWA,4,1,-,S8
+GORP,KERC,2,0,5326,Gorczewska-Leszno
+POWA,MARY,4,1,-,S8
+POWA,OKOP,3,0,5328,Powazkowska
+MARY,WISG,5,1,-,S8
+MARY,WILS,3,0,3375,Slowackiego
+PULK,MARY,2,0,3332,Marymoncka
+PULK,WISG,3,0,-,Wislostrada
+WISG,WGDA,4,1,3378,Wybrzeze Gdynskie
+WILS,GDAN,2,0,5330,Mickiewicza
+WILS,RADO,3,0,5379,al. Jana Pawla II
+GDAN,RADO,3,0,-,Slominskiego
+WGDA,GDAN,3,0,-,Slominskiego
+GDAN,BANK,2,0,-,Andersa
+RADO,JPSO,3,0,-,al. Jana Pawla II
+RADO,OKOP,2,0,-,Okopowa
+OKOP,KERC,2,0,5327,Okopowa
+KERC,DASZ,3,0,-,Towarowa
+KERC,JPSO,3,0,-,al. Solidarnosci
+JPSO,BANK,3,0,-,al. Solidarnosci
+JPSO,ONZ,3,0,-,al. Jana Pawla II
+BANK,SWIE,3,0,2207,Marszalkowska
+DASZ,ONZ,3,0,-,Prosta
+ONZ,SWIE,2,0,-,Swietokrzyska
+ONZ,CHAL,3,0,2305,al. Jana Pawla II
+WSWI,SWIE,1,0,-,Swietokrzyska
+SWIE,DMOW,3,0,-,Marszalkowska
+CHAL,DMOW,3,0,-,Al. Jerozolimskie
+GAUL,DMOW,3,0,-,Al. Jerozolimskie
+WGDA,WSWI,4,1,-,Wislostrada
+WISL,WSWI,4,1,2362,Wybrzeze Kosciuszkowskie

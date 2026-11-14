@@ -1,0 +1,70 @@
+id,lon,lat,signals,name
+PULK,20.9370,52.3040,0,Pulkowa/Most Sklodowskiej-Curie
+MODS,20.9700,52.3165,1,Modlinska/Swiatowida
+MODP,20.9830,52.3095,1,Modlinska/Plochocinska
+ZER,20.9990,52.2935,0,Modlinska/S8 Torunska
+LAB,21.0540,52.3010,0,S8/Glebocka
+MARK,21.0860,52.3045,0,S8/Radzyminska
+RADL,21.0720,52.2850,1,Radzyminska/Lodygowa
+RADT,21.0600,52.2745,1,Radzyminska/Trocka
+WISG,20.9700,52.2850,0,Wislostrada/Most Grota
+MARY,20.9600,52.2785,0,S8/Marymoncka
+POWA,20.9500,52.2640,0,S8/Powazkowska
+GORP,20.9560,52.2400,1,Gorczewska/Prymasa Tysiaclecia
+KASP,20.9600,52.2300,1,Wolska-Kasprzaka/Prymasa Tysiaclecia
+ZESL,20.9650,52.2130,1,Jerozolimskie/Rondo Zeslancow
+ZAWI,20.9893,52.2247,1,Plac Zawiszy
+DASZ,20.9840,52.2303,1,Rondo Daszynskiego
+KERC,20.9805,52.2388,1,Towarowa/Solidarnosci
+JPSO,20.9935,52.2425,1,Jana Pawla II/Solidarnosci
+BANK,21.0015,52.2445,1,Plac Bankowy
+RADO,20.9825,52.2545,1,Rondo Radoslaw
+GDAN,20.9945,52.2575,1,Andersa/Slominskiego
+WGDA,21.0020,52.2600,0,Wislostrada/Most Gdanski
+ONZ,20.9985,52.2330,1,Rondo ONZ
+SWIE,21.0085,52.2352,1,Marszalkowska/Swietokrzyska
+DMOW,21.0116,52.2299,1,Rondo Dmowskiego
+CHAL,21.0022,52.2270,1,Jerozolimskie/Chalubinskiego
+GAUL,21.0212,52.2316,1,Rondo de Gaulle'a
+WASZ,21.0515,52.2386,1,Rondo Waszyngtona
+WSWI,21.0300,52.2405,1,Wislostrada/Most Swietokrzyski
+WISL,21.0445,52.2240,0,Czerniakowska/Trasa Lazienkowska
+CZEG,21.0480,52.2100,1,Czerniakowska/Gagarina
+CZEW,21.0600,52.1890,0,Czerniakowska/Trasa Siekierkowska
+SOBW,21.0485,52.1790,1,Sobieskiego/Witosa
+PULD,21.0200,52.1730,0,Pulawska/Dolina Sluzewiecka
+PULW,21.0235,52.1810,1,Pulawska/Wilanowska
+PULG,21.0230,52.2075,1,Pulawska/Goworka
+BELG,21.0310,52.2070,1,Belwederska/Gagarina
+NIEA,21.0045,52.2170,0,Niepodleglosci/Trasa Lazienkowska
+ZWIW,20.9870,52.2115,1,Zwirki i Wigury/Wawelska
+GROW,20.9790,52.2130,1,Grojecka/Wawelska
+GROH,20.9515,52.1840,1,Krakowska/Hynka
+ZWIH,20.9790,52.1830,1,Zwirki i Wigury/Marynarska
+MARW,21.0000,52.1800,1,Marynarska/Woloska
+JERL,20.9300,52.2005,1,Jerozolimskie/Lopuszanska
+POLP,20.9160,52.2245,1,Polczynska/Powstancow Slaskich
+GORW,20.9135,52.2400,1,Gorczewska/Powstancow Slaskich
+RADP,20.9160,52.2560,1,Radiowa/Powstancow Slaskich
+GORL,20.8985,52.2390,1,Gorczewska/Lazurowa
+POLL,20.8930,52.2190,1,Polczynska/Lazurowa
+WILS,20.9860,52.2690,1,Plac Wilsona
+STAR,21.0205,52.2640,1,Rondo Starzynskiego
+ZABA,21.0375,52.2675,1,Rondo Zaba
+REMB,21.0272,52.2935,1,Rembielinska/Kondratowicza
+KONW,21.0515,52.2915,1,Kondratowicza/Sw. Wincentego
+WILE,21.0345,52.2547,1,Targowa/Solidarnosci
+TARZ,21.0445,52.2485,1,Targowa/Zieleniecka
+WIAT,21.0850,52.2443,1,Rondo Wiatraczna
+GMAR,21.1190,52.2330,1,Plowiecka/Marsa
+PLOW,21.1173,52.2290,0,Ostrobramska/Trasa Siekierkowska
+OSTR,21.0880,52.2345,1,Ostrobramska/Zamieniecka
+WALZ,21.0570,52.2275,0,Wal Miedzeszynski/Trasa Lazienkowska
+WALS,21.0925,52.2145,0,Wal Miedzeszynski/Trasa Siekierkowska
+MARZ,21.1370,52.2480,1,Marsa/Zolnierska
+PULP,21.0180,52.1510,1,Pulawska/Pileckiego
+KENP,21.0515,52.1435,1,KEN/Plaskowickiej
+ROSP,21.0600,52.1475,1,Rosola/Plaskowickiej
+DOLN,21.0390,52.1760,1,Dolina Sluzewiecka/Nowoursynowska
+WIL,21.0870,52.1660,1,Wilanow
+OKOP,20.9800,52.2505,1,Okopowa/Powazkowska
