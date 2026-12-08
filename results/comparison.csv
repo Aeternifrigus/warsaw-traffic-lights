@@ -1,0 +1,33 @@
+day,peak,controller,delay_s_per_car,agent_better_by_s,ci95,agent_wins,hours,inner_city_kmh
+typical day,Morning,Textbook fixed plan,147.06,25.25,0.62,20,20,29.9
+typical day,Morning,Tuned fixed plan,125.3,3.49,0.29,20,20,31.4
+typical day,Morning,Max-pressure,196.37,74.56,1.18,20,20,27.1
+typical day,Morning,City agent,121.81,0.0,0.0,0,20,31.7
+typical day,Evening,Textbook fixed plan,140.87,26.06,0.43,20,20,30.5
+typical day,Evening,Tuned fixed plan,118.72,3.91,0.23,20,20,32.2
+typical day,Evening,Max-pressure,192.45,77.64,1.42,20,20,27.7
+typical day,Evening,City agent,114.81,0.0,0.0,0,20,32.7
+different trip pattern,Morning,Textbook fixed plan,174.99,48.24,5.05,20,20,27.4
+different trip pattern,Morning,Tuned fixed plan,151.06,24.31,5.15,20,20,28.6
+different trip pattern,Morning,Max-pressure,205.81,79.05,7.18,20,20,26.4
+different trip pattern,Morning,City agent,126.75,0.0,0.0,0,20,31.2
+different trip pattern,Evening,Textbook fixed plan,172.86,52.29,6.85,20,20,27.8
+different trip pattern,Evening,Tuned fixed plan,149.47,28.89,6.4,20,20,29.0
+different trip pattern,Evening,Max-pressure,200.95,80.37,4.14,20,20,27.0
+different trip pattern,Evening,City agent,120.58,0.0,0.0,0,20,32.2
+10% more traffic,Morning,Textbook fixed plan,194.11,48.65,1.7,20,20,27.3
+10% more traffic,Morning,Tuned fixed plan,161.86,16.4,1.19,20,20,28.8
+10% more traffic,Morning,Max-pressure,262.1,116.65,2.66,20,20,23.9
+10% more traffic,Morning,City agent,145.46,0.0,0.0,0,20,29.7
+10% more traffic,Evening,Textbook fixed plan,190.63,46.86,1.99,20,20,28.0
+10% more traffic,Evening,Tuned fixed plan,158.39,14.63,1.45,20,20,29.6
+10% more traffic,Evening,Max-pressure,263.57,119.81,2.66,20,20,24.6
+10% more traffic,Evening,City agent,143.77,0.0,0.0,0,20,30.8
+20% less traffic,Morning,Textbook fixed plan,129.92,17.18,0.15,20,20,31.1
+20% less traffic,Morning,Tuned fixed plan,113.4,0.66,0.05,20,20,32.5
+20% less traffic,Morning,Max-pressure,149.88,37.14,1.0,20,20,29.7
+20% less traffic,Morning,City agent,112.74,0.0,0.0,0,20,32.6
+20% less traffic,Evening,Textbook fixed plan,124.34,19.26,0.23,20,20,31.7
+20% less traffic,Evening,Tuned fixed plan,105.91,0.83,0.06,20,20,33.3
+20% less traffic,Evening,Max-pressure,146.94,41.87,0.8,20,20,30.2
+20% less traffic,Evening,City agent,105.08,0.0,0.0,0,20,33.5

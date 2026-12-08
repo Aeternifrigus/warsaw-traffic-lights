@@ -1,0 +1,5 @@
+junction_load,lanes_added,day,peak,Textbook fixed plan,Tuned fixed plan,Max-pressure,City agent,agent_beats_tuned_of_10
+0.65,261,typical day,Morning,125.0,112.4,158.7,108.6,10
+0.65,261,typical day,Evening,125.3,111.5,153.3,109.2,10
+0.65,261,different trip pattern,Morning,142.7,129.3,161.3,110.7,10
+0.65,261,different trip pattern,Evening,150.1,134.5,158.6,111.9,10
