@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Warsaw traffic light test</title>
+<meta name="claude:search" content="A side-by-side replay of a simulated Warsaw rush hour on the main roads, with tuned fixed traffic lights on one map and a learning agent on the other. Pick morning or evening and an ordinary or unusual day, press play, and see where queues build. Below are bar comparisons of average delay and notes on what is measured and what is simulated.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0e0e0e,#f4f4f4);--soft:light-dark(#5c5c5c,#a6a6a6);--road:light-dark(#c9c9c9,#3d3d3d);--red:light-dark(#e4002b,#ff4d63);--bar:light-dark(#8b8b8b,#7c7c7c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,Arial,sans-serif}
+.w{max-width:1240px;margin:auto;padding:0 16px}h1,h2{font-stretch:112%;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(30px,4.4vw,48px)}h2{font-size:26px}p{max-width:68ch}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header.w{border-top:10px solid var(--ink);padding:24px 16px 10px}.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}button{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}#play{background:var(--red);border-color:var(--red);color:light-dark(#fff,#0e0e0e);min-width:92px}input{flex:1 1 200px;accent-color:var(--red);height:44px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two h2{font-size:19px}.big{font-size:clamp(30px,5vw,54px);font-weight:800;font-stretch:112%;line-height:1}.two svg{width:100%;display:block;margin-top:6px}.soft{color:var(--soft)}figure{margin:0}</style>
+<header class="w"><h1>In simulation, learning lights cut delay 3% on an ordinary day and 16 to 19% when traffic shifts.</h1>
+<p>One simulated rush hour on Warsaw's main roads, run twice with exactly the same cars. Thicker red means longer queues at the lights.</p></header>
+<main class="w"><div class="ctl" id="days"></div>
+<div class="two"><figure><h2>Tuned fixed lights</h2><div class="big" id="df"></div><div class="soft">average delay per car</div><svg id="mf" role="img" aria-label="Map of queues with fixed lights"></svg></figure>
+<figure><h2>Learning agent</h2><div class="big" id="da"></div><div class="soft">average delay per car</div><svg id="ma" role="img" aria-label="Map of queues with the agent"></svg></figure></div>
+<div class="ctl"><button id="play">Play</button><input id="t" type="range" min="0" max="20" value="20" aria-label="Minute of the rush hour"><span id="clock" style="min-width:9em"></span></div>
+<p class="soft" id="info">Loading the map…</p>
+<style>.r{display:grid;grid-template-columns:190px 1fr 1fr;gap:6px 20px;border-top:2px solid var(--ink);padding:12px 0}.b{height:20px;background:var(--bar)}.b.a{background:var(--red)}.v{display:grid;grid-template-columns:1fr 62px;gap:8px;align-items:center;font-variant-numeric:tabular-nums;margin:3px 0}section{margin:44px 0}@media(max-width:640px){.r{grid-template-columns:1fr 1fr}.r>b{grid-column:1/-1}.two{gap:10px}}ul{padding-left:20px;max-width:72ch}li{margin:6px 0}</style>
+<section><h2>Average delay over 20 unseen rush hours each</h2><p class="soft">Seconds per car. Grey is the tuned fixed plan, red is the agent. The agent was lower in all 160 hours.</p><div id="bars"></div></section>
+<section><h2>What is real here, and what is not</h2><ul>
+<li><b>Measured:</b> rush-hour car counts in both directions at 76 points, from the Warsaw road authority's 2019 report.</li>
+<li><b>Real layout, simplified:</b> 69 main junctions and 134 roads. Positions were checked against OpenStreetMap. Small streets are left out.</li>
+<li><b>Estimated:</b> where each car starts and ends. The trips are fitted so the counted roads match. On counters hidden from the fit, the typical error was 31%.</li>
+<li><b>Assumed:</b> lane numbers. With fewer or more lanes at the junctions, the agent's lead stayed at 2 to 6% on ordinary days and 14 to 21% on unusual ones.</li>
+<li><b>Not the city's own lights:</b> Warsaw's signal plans are not public city-wide, so the fixed plan is the best one I could tune.</li>
+<li><b>Too optimistic on speed:</b> simulated inner-city traffic runs at about 31 to 32 km/h. TomTom's 2025 figure for the centre at rush hour is about 24.5 km/h.</li></ul>
+<p class="soft">Traffic counts: Zarząd Dróg Miejskich, Warsaw, 2019. Map data © OpenStreetMap contributors.</p></section></main>
+<script>{
+const $=i=>document.getElementById(i),B=[["Ordinary day","Trips as fitted to the counts",125.3,121.8,118.7,114.8],["Unusual day","Same number of cars, different trips",151.1,126.8,149.5,120.6],["10% more cars","Trips also vary a little",161.9,145.5,158.4,143.8],["20% fewer cars","Trips also vary a little",113.4,112.7,105.9,105.1]];
+const pair=(n,a,b)=>`<div><span class="soft">${n}</span>${[a,b].map((v,i)=>`<div class="v"><div class="b ${i?"a":""}" style="width:${v/170*100}%"></div><span>${v.toFixed(1)} s</span></div>`).join("")}</div>`;
+$("bars").innerHTML=B.map(b=>`<div class="r"><b>${b[0]}<br><span class="soft" style="font-weight:400">${b[1]}</span></b>${pair("Morning",b[2],b[3])}${pair("Evening",b[4],b[5])}</div>`).join("");
+const RUN=[["typical_am","Ordinary morning"],["typical_pm","Ordinary evening"],["different_am","Unusual morning"],["different_pm","Unusual evening"]];
+let M=null,run="different_am",timer=null;
+$("days").innerHTML=RUN.map(r=>`<button data-r="${r[0]}" aria-pressed="${r[0]==run}">${r[1]}</button>`).join("");
+$("days").onclick=e=>{const b=e.target.closest("button");if(!b)return;run=b.dataset.r;for(const c of $("days").children)c.setAttribute("aria-pressed",c==b);draw()};
+const X=lo=>(lo-20.862)*612.5*1.5,Y=la=>(52.332-la)*1000*1.5,NS="http://www.w3.org/2000/svg";
+const LAB=[["Bielany",20.925,52.288],["Praga",21.052,52.2585],["Wola",20.968,52.2435],["Centre",21.013,52.2395],["Mokotów",21.009,52.196],["Ursynów",21.034,52.158],["Bemowo",20.897,52.249],["Wilanów",21.098,52.174]];
+function build(el){let k=0;const g=M.links.map((l,i)=>{let a=l[0]>=0?M.xy[l[0]]:null,b=l[1]>=0?M.xy[l[1]]:null;if(!a||!b){const o=a||b,d=M.gates[(i-(M.links.length-2*M.gates.length))>>1]*Math.PI/180,e=[o[0]+Math.sin(d)*.0147,o[1]+Math.cos(d)*.009];a=a||e;b=b||e}
+ const x=X(a[0]),y=Y(a[1]),u=X(b[0]),v=Y(b[1]),n=Math.hypot(u-x,v-y)||1,ox=-(v-y)/n*1.6,oy=(u-x)/n*1.6;return[x+ox,y+oy,u+ox,v+oy]});
+ el.setAttribute("viewBox","-8 6 286 285");
+ el.innerHTML=g.map(p=>`<line x1="${p[0]}" y1="${p[1]}" x2="${p[2]}" y2="${p[3]}" stroke="var(--road)" stroke-width="1.6"/>`).join("")+`<g>${g.map((p,i)=>{const n=Math.hypot(p[2]-p[0],p[3]-p[1])||1;return`<line data-n="${n}" x1="${p[2]}" y1="${p[3]}" x2="${p[2]}" y2="${p[3]}" data-x="${p[0]-p[2]}" data-y="${p[1]-p[3]}" stroke="var(--red)" stroke-linecap="round"><title></title></line>`}).join("")}</g>`+LAB.map(l=>`<text x="${X(l[1])}" y="${Y(l[2])}" font-size="8" font-weight="700" text-anchor="middle" fill="var(--ink)" stroke="var(--bg)" stroke-width="2.5" paint-order="stroke">${l[0]}</text>`).join("")}
+function paint(el,q){const L=el.querySelector("g").children;q.forEach((v,i)=>{const e=L[i],f=Math.min(1,v/45);e.setAttribute("x2",+e.getAttribute("x1")+e.dataset.x*Math.max(.12,f));e.setAttribute("y2",+e.getAttribute("y1")+e.dataset.y*Math.max(.12,f));e.setAttribute("stroke-width",v<6?0:1.4+3.6*f);e.firstChild.textContent=`${M.links[i][2]}: ${v} cars waiting per lane`})}
+function draw(){if(!M)return;const r=M.runs[run],k=+$("t").value;paint($("mf"),r.fixed[k]);paint($("ma"),r.agent[k]);$("df").textContent=r.delay[0].toFixed(0)+" s";$("da").textContent=r.delay[1].toFixed(0)+" s";$("clock").textContent=`Minute ${k*3} of 60`;$("info").textContent=`${r.cars.toLocaleString("en")} cars set off in this hour. This is the middle result of 20 test hours, not the best one. Hover over a road for its queue.`}
+$("t").oninput=()=>{stop();draw()};function stop(){clearInterval(timer);timer=null;$("play").textContent="Play"}
+$("play").onclick=()=>{if(timer)return stop();if(+$("t").value==20)$("t").value=0;draw();$("play").textContent="Pause";timer=setInterval(()=>{const t=$("t");if(+t.value>=20)return stop();t.value=+t.value+1;draw()},450)};
+fetch("map.json").then(r=>r.json()).then(d=>{M=d;build($("mf"));build($("ma"));draw()}).catch(()=>{$("info").textContent="The map data didn't load. Reload the page to try again."});
+}</script></body></html>
