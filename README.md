@@ -13,8 +13,6 @@ That needs `data/runs`, `data/transit.npz` and `data/raw`, which git ignores: ma
 
 ## How the project is split
 
-Each part builds on the one before it. See [CONTRIBUTING.md](CONTRIBUTING.md) for who looks after which files.
-
 | Part | What it is | Main files |
 |---|---|---|
 | 1 | The first version: 69 junctions | `city.py`, `sim.py`, `policy.py`, `compare.py`, `map/` |
