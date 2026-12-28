@@ -1,0 +1,282 @@
+id,junction,lat,lon,year,lights,arms,am_peak,midday,pm_peak
+1,ul. Starzyńskiego - ul. Namysłowska,52.26673,21.03039,2023,tak,3,3785,2382,3297
+4,ul. Marsa - ul. Żołnierska - ul. Rekrucka,52.24399,21.13863,2023,tak,4,1988,1463,2240
+2,ul. Żegańska - ul. Dworcowa,52.20548,21.17094,2023,nie,5,2347,1849,2468
+3,ul. Żegańska - ul. Pożaryskiego,52.2061,21.17468,2023,nie,4,2432,1628,2261
+6,ul. Polska - al. Becka,52.20378,21.0746,2023,nie,3,736,263,688
+7,ul. Drewny - ul. Korbońskiego,52.13083,21.09828,2023,tak,3,3297,2380,3296
+8,ul. Czecha - ul. Sejmikowa - ul. Powszechna,52.22632,21.14914,2023,nie,4,4664,3164,4408
+9,ul. Czecha - ul. Potockich - ul. Marysińska,52.22617,21.15389,2023,tak,3,3672,2609,3603
+10,ul. Czecha - ul. Kościuszkowców - ul. Kajki,52.2259,21.16141,2023,tak,4,3672,2914,3900
+11W,ul. Strażacka - ul. Żołnierska (W),52.26025,21.14366,2023,nie,3,1568,1328,1741
+12,ul. Grójecka - ul. Włodarzewska,52.20217,20.96859,2023,nie,1,464,406,527
+13,ul. Grójecka - ul. Korotyńskiego,52.20262,20.96916,2023,tak,4,4091,2692,3467
+14,Al. Jerozolimskie - ul. Lindleya - ul. Żelazna,52.22647,20.9958,2023,tak,4,3510,3486,3320
+15,ul. Towarowa - ul. Chłodna - ul. Wolska,52.2356,20.98065,2023,tak,4,2204,2170,2277
+16,al. Krakowska - ul. Bakalarska - ul. Lechicka,52.19315,20.96076,2023,tak,4,3881,2858,3732
+17,ks. Popiełuszki - ul. Krasińskiego,52.26643,20.97712,2023,tak,4,2539,2159,2579
+18,ul. Okopowa - ul. Anielewicza,52.24424,20.97738,2023,tak,3,2441,2078,2742
+19,ul. Grójecka - ul. Wawelska - ul. Kopińska,52.21632,20.98113,2023,tak,4,4656,3873,4332
+20,ul. Okopowa - ul. Żytnia zach.,52.23959,20.97758,2023,tak,3,1350,1442,2072
+21,ul. Okopowa - ul. Żytnia wsch.,52.23987,20.9794,2023,tak,3,1796,1219,1438
+22,ul. Prosta - ul. Żelazna,52.23193,20.99252,2023,tak,4,3669,3612,3604
+23,ul. Grochowska - ul. Podolska,52.23987,21.11414,2023,tak,4,2697,2085,2529
+24,ul. Andersa - al. Solidarności - pl. Bankowy,52.24438,21.00105,2023,tak,4,3875,3472,3740
+25,pl. Bankowy - ul. Elektoralna - ul. Marszałkowska - ul. Senatorska,52.24234,21.00345,2023,tak,4,2466,2386,2628
+26,ul. Wysockiego - ul. Bazyliańska,52.29126,21.01834,2023,tak,3,3079,2257,3038
+27,ul. Słomińskiego - ul. Międzyparkowa,52.25853,21.00197,2023,tak,3,4686,2991,4021
+28,ul. Słomińskiego - ul .Szymanowska,52.25857,21.00289,2023,nie,3,4215,3048,3975
+29,ul. Łodygowa - ul. Potulicka - ul. Wyspowa,52.2866,21.08287,2023,tak,4,1517,1283,1673
+30,ul. Górczewska - ul. Powstańców Śląskich,52.23915,20.91315,2023,tak,4,4003,3022,4390
+31,ul. Powstańców Śląskich - ul. Bolkowska - ul. Pełczyńskiego,52.24212,20.91256,2023,tak,4,2983,1996,3340
+32,ul. Powstańców Śląskich - Synów Pułku - Borowej Góry,52.22515,20.91643,2023,tak,4,1709,1530,2101
+33,ul. Marynarska - ul.Wołoska - al. Wilanowska - ul.Rzymowskiego,52.17813,21.00227,2023,tak,4,5499,4646,5472
+34,ul. Powstańców Śląskich - ul.Wrocławska,52.25722,20.9198,2023,tak,4,2492,1753,2813
+35,ul. Księżnej Anny - ul. Zabraniecka,52.26077,21.07685,2023,nie,4,1689,1383,1794
+36,ul. Wóycickiego - ul. Żubrowa,52.31169,20.91502,2023,nie,4,1226,766,1211
+37,ul. Ciszewskiego - ul.Cynamonowa,52.15552,21.04187,2023,tak,3,1493,1310,1642
+38,ul. Nowoursynowska 159C,52.16095,21.04958,2023,tak,3,1010,573,923
+39,ul. Nowoursynowska 166,52.16302,21.04745,2023,tak,4,971,599,965
+40,ul. Przy Bażantarni / Raabego,52.13755,21.06408,2023,nie,3,747,316,602
+41,ul. Raabego 2,52.13853,21.06324,2023,nie,4,222,31,119
+43,ul. Myśliborska - ul. Dorodna,52.30108,20.97941,2023,nie,3,532,264,607
+44,ul. Myśliborska - ul. Ku Rzece,52.29959,20.98079,2023,nie,4,193,94,195
+45,ul. Lewandów - ul. Oknicka,52.32259,21.07973,2023,nie,3,941,573,1209
+46,ul. Płaskowickiej - ul. Stryjeńskich - ul. Dereniowa,52.1423,21.04499,2023,nie,4,2761,2090,2584
+47,ul. Płaskowickiej - al. Komisji Edukacji Narodowej,52.14541,21.05178,2023,nie,4,3026,2423,2670
+48,ul. Płaskowickiej - ul. Braci Wagów,52.14401,21.04888,2023,nie,4,1409,1368,1359
+49,ul. Syta - ul. Lercha,52.16203,21.11471,2023,nie,3,380,274,385
+50,Al. Jerozolimskie - ul. Białobrzeska,52.22177,20.97782,2023,tak,3,2861,2524,2304
+51,ul. Syta - ul. Vogla,52.16505,21.10937,2023,nie,4,1578,1032,1715
+52,ul. Pawińskiego - ul.Pruszkowska,52.2026,20.97427,2023,nie,3,1065,615,1128
+53,ul. Gotarda - ul. Bokserska,52.16908,20.99976,2023,tak,3,1294,738,1197
+54,ul. Belgradzka - ul.KEN,52.13984,21.05766,2023,tak,4,2231,1436,2090
+55,ul. Ciszewskiego - ul. Pileckiego,52.14947,21.0326,2023,tak,4,3383,2348,3190
+57,al. Reymonta - ul. Maczka - ul. Powstańców Śląskich,52.26859,20.93256,2023,tak,3,3733,3103,3475
+58,ul. Stawki - ul. Dzika - Karmelicka,52.2519,20.98841,2023,tak,4,1464,1219,1340
+59,pl. Wilsona,52.26894,20.98637,2023,tak,5,2100,1655,2232
+60,ul. Romaszewskiego - ul.Magiera,52.27074,20.95496,2023,nie,3,448,396,555
+61,al. Reymonta - ul. Kochanowskiego - ul. Conrada,52.27126,20.93399,2023,tak,4,3092,2458,3358
+62,ul. Żwirki i Wigury - ul. Księcia Trojdena,52.20527,20.98619,2023,tak,4,3452,3516,3610
+63,ul. Wolumen - ul. Wergiliusza,52.2848,20.93929,2023,nie,4,772,291,420
+64,ul. Wolumen - ul. Szkola,52.28405,20.93847,2023,nie,1,327,91,173
+65,ul. Domaniewska - ul. Langego,52.1834,21.00933,2023,nie,3,1318,1055,1422
+66,ul. Radiowa - ul. Ebro,52.25835,20.89931,2023,nie,3,1351,921,1391
+67,ul. Samogłoska - ul. Balaton,52.31155,20.92019,2023,nie,4,385,94,227
+68,ul. Balaton 22,52.3111,20.92079,2023,nie,1,208,,
+69,ul. Samogłoska 9,52.31101,20.91918,2023,nie,1,119,,
+97,ul. 1 Praskiego Pułku - ul. Armii Krajowej,52.25041,21.22455,2024,tak,4,1168,940,1204
+96,ul. 1 Praskiego Pułku - ul. Mazowiecka,52.22474,21.22308,2024,nie,4,1052,886,1177
+121,ul. Annopol - ul. Daniszewska,52.30972,21.01502,2024,tak,4,1090,568,841
+72,ul. Kondratowicza - ul. Rembielińska - ul. Bazyliańska,52.29358,21.02721,2024,tak,4,1491,1095,1495
+105,ul. Broniewskiego - ul. Jarzębskiego - ul. Galla Anonima ,52.27181,20.94502,2024,tak,4,1400,1094,1380
+89,ul. Chodecka - ul. Wyszogrodzka,52.28804,21.04065,2024,tak,3,1115,688,1047
+82,ul. Bolesława Chrobrego - ul. Husarska - ul. Sklepowa,52.20171,20.9148,2024,nie,4,1211,1299,1417
+100,ul. Cybernetyki 4,52.17549,20.99819,2024,nie,4,1140,1248,1379
+98,ul. Czerniakowska - ul. Chełmska,52.20249,21.04975,2024,tak,3,4564,4014,4454
+90,ul. Dereniowa -  ul. Gandhi,52.14781,21.04226,2024,tak,4,2008,1092,2071
+116,ul. Domaniewska - ul. Bryły,52.18343,21.01176,2024,nie,3,1376,1052,1429
+101,ul. Gandhi - ul. Cynamonowa,52.15115,21.04944,2024,tak,4,1659,1010,1677
+99,ul. Grochowska - ul. Jubilerska - ul. Olszynki Grochowskiej ,52.23727,21.12011,2024,tak,4,2706,2422,3115
+92,ul. Jagiellońska - plac Hallera [N],52.25943,21.02552,2024,tak,3,1245,1089,1164
+93,ul. Jagiellońska - plac Hallera [S],52.25888,21.02619,2024,tak,3,1135,1032,1115
+103,ul. Władysława Jagiełły - ul. Traktorzystów - ul. Wojciechowskiego,52.19645,20.88265,2024,nie,3,1411,1194,1562
+107,ul. Kasprowicza - ul. Lindego - al. Reymonta ,52.28568,20.94107,2024,tak,4,3358,2624,3627
+108,ul. Kasprowicza - ul. Przy Agorze - ul. Sokratesa ,52.28898,20.93376,2024,tak,4,3082,2298,3211
+109,ul. Kasprowicza - ul. Przytyk ,52.28772,20.93645,2024,tak,3,1441,1073,1466
+110,ul. Kasprowicza - ul. Wergiliusza,52.28674,20.93817,2024,tak,3,1494,1191,1523
+114,ul. Kleszczowa - ul. Ryżowa - ul. Solipska - ul. Bolesława Chrobrego,52.28674,20.93817,2024,nie,4,1785,1712,1795
+70,ul. Kondratowicza - ul. Chodecka,52.29253,21.04163,2024,tak,4,2352,1703,2237
+73,ul. Kondratowicza - ul. Łabiszyńska,52.29327,21.03244,2024,tak,4,1658,1393,1729
+74,ul. Kondratowicza - ul. Malborska - ul. 20 Dywizji Piechoty WP,52.29199,21.04859,2024,tak,4,1874,1383,1943
+75,ul. Kondratowicza - ul. św. Wincentego,52.29213,21.05169,2024,tak,4,2570,2165,2722
+111,ul. Marszałkowska - ul. Sienkiewicza,52.23361,21.00947,2024,nie,2,1378,1637,1310
+94,ul. Mehoffera - ul. Myśliborska - ul. Strumykowa,52.32453,20.94691,2024,tak,4,1013,641,1131
+77,ul. Modlińska - ul. Światowida,52.34216,20.953,2024,tak,3,4303,3452,4541
+76,ul. Modlińska - ul. Światowida - ul. Kołacińska,52.32113,20.972,2024,tak,4,5576,4358,5948
+119,Most Świętokrzyski - ul. Wybrzeże Szczecińskie - ul. Zamoście,52.2436,20.03834,2024,tak,4,3820,3373,4448
+80,ul. Myśliborska - ul. Obrazkowa - ul. Kuklińskiego ,52.31274,20.96567,2024,tak,4,3399,2390,3868
+106,ul. Nocznickiego - P&R Metro Młociny,52.28961,20.92832,2024,tak,3,1137,780,1080
+88, ul. Nowoursynowska - ul. Fort Służew ,52.16625,21.04141,2024,nie,2,474,460,478
+81,ul. Płochocińska - ul. Krzyżówki - ul. Spedycyjna,52.31102,20.99338,2024,tak,4,2042,1870,2272
+71,ul. Płochocińska - ul. Szamocin,52.34925,21.02905,2024,nie,3,1835,1343,1843
+117,ul. Poleczki - ul. Poloneza - ul. Wyczółki,52.15476,21.007,2024,tak,4,2195,1151,1828
+118,Al. Prymasa Tysiąclecia - ul. Górczewska,52.23794,20.95618,2024,tak,4,4583,3937,4830
+83,Al. Prymasa Tysiąclecia - ul. Wolska,52.23114,20.95639,2024,tak,4,4090,3441,4017
+95,ul. Rolna - ul. Wałbrzyska,52.1734,21.02619,2024,tak,4,1868,1331,1820
+115,ul. Ryżowa - ul. Dzieci Warszawy ,52.19221,20.90819,2024,tak,4,1384,1036,1384
+112,ul. Sienkiewicza - ul. Jasna ,52.23421,21.01188,2024,nie,3,361,495,368
+91,ul. Słowackiego - ul. ks. Popiełuszki - ul. Potocka - ul. Gdańska,52.27152,21.97569,2024,tak,4,2571,2130,2757
+87,ul. Suwak - ul. Konstruktorska,52.18546,20.98948,2024,nie,4,762,432,795
+86,ul. Suwak - ul. J.P. Woronicza - ul. Etiudy Rewolucyjnej ,52.18922,20.98894,2024,nie,4,1566,888,1480
+78,ul. Szamocin - ul. Ornecka,52.34996,21.01283,2024,nie,4,687,193,405
+85,ul. Trakt Brzeski - ul. 1 Praskiego Pułku - ul. Jana Pawła II ,52.22376,21.22306,2024,tak,4,3869,2804,4095
+102,ul. Wał Miedzeszyński - al. Józefa Poniatowskiego,52.23528,21.04619,2024,tak,3,3687,3172,3910
+79,ul. Wałuszewska - ul. Żyrardowska,52.34531,21.99764,2024,nie,3,927,269,533
+84,ul. św. Wincentego - ul. św. Wincentego 110 ,52.29054,21.04987,2024,nie,4,1044,973,1106
+104A,ul. Wybrzeże Szczecińskie - ul. Okrzei,52.24818,21.02881,2024,tak,2,2304,2278,3125
+104B,ul. Wybrzeże Szczecińskie - ul. Okrzei,52.24818,21.02881,2024,tak,2,1527,2352,2095
+113,ul. Złota - ul. Zgoda - ul. Jasna - ul. Brokla,52.23315,21.01267,2024,nie,3,522,787,663
+122,ul. Banacha - ul. Żwirki i Wigury ,52.2102771,20.9879342,2024,tak,3,4497,4013,4479
+123,ul. Banacha - ul. Pawińskiego,52.2106032,20.9802839,2024,tak,3,2171,1707,2134
+124,ul. Globusowa - ul. Zdobnicza - ul. Dźwigowa - ul. Wałowicka,52.2092052,20.9135478,2024,tak,4,2053,1848,2201
+125,ul. Kleszczowa - ul. Dojazdowa - ul. Płomyka,52.1984425,20.9190558,2024,nie,4,1436,1240,1378
+126,ul. Jagiellońska - ul. Kępna,52.24991,21.0373126,2024,tak,4,716,663,1175
+127,ul. Jana Pawła II - ul. Cieplarniana (Wesoła),52.2163611,21.2344476,2024,tak,4,810,516,927
+128,ul. Trakt Brzeski - ul. Jana Pawła II - al. marsz. J. Piłsudskiego (Wesoła),52.2230502,21.2432305,2024,tak,4,4386,3218,4481
+129,ul. Jana Pawła II - ul. Gościniec (Wesoła),52.2222312,21.2433409,2024,nie,4,1028,918,966
+130,ul. Szaserów - ul. Chłopickiego,52.2461973,21.1052988,2024,tak,4,1405,1031,1454
+131,ul. Wał Miedzeszyński - ul. Przylaszczkowa,52.153762,21.1863139,2024,nie,4,1791,1441,1812
+132,ul. Chełmżyńska - ul. Niepołomicka,52.2465294,21.1331557,2024,nie,4,976,706,928
+133,ul. Rzymowskiego - ul. Cybernetyki - ul. Orzycka,52.1750961,21.0026651,2024,tak,4,4336,3538,4570
+134,ul. Płochocińska 65,52.3211592,21.0244028,2024,nie,3,1077,1372,1687
+135,ul. Świerszcza - ul. Chrościckiego,52.2060766,20.9132858,2024,nie,3,1093,502,1101
+136,ul. Dickensa - ul. Trzech Budrysów,52.2075003,20.9667555,2024,nie,3,1022,898,1122
+137,ul. Or-Ota - al. Wojska Polskiego,52.2631652,20.9846509,2024,nie,2,357,249,286
+138,ul. Or-Ota - ul. gen. Zajączka,52.2611326,20.9851834,2024,nie,3,149,,
+139,ul. Boguckiego - al. Wojska Polskiego,52.2629122,20.9826567,2024,nie,3,457,299,358
+140,al. Zjednoczenia - ul. Schroegera,52.2791917,20.9487753,2024,nie,4,722,530,716
+141,ul. Schroegera - ul. Fontany,52.2787489,20.9504212,2024,nie,4,182,87,128
+142,ul. Klaudyny - ul. Pęcicka,52.2804749,20.9733621,2024,nie,3,570,418,536
+143,ul. Niecała - ul. Canaletta,52.2426199,21.0089421,2024,nie,2,255,92,85
+144,ul. Niska - ul. Karmelicka,52.251529,20.9888178,2024,nie,4,406,253,463
+145,ul. Świderska - ul. Świętosławskiego,52.3166037,20.9519736,2024,nie,4,1084,665,995
+146,ul. Broniewskiego - ul. Braci Załuskich,52.265245,20.9689093,2024,nie,3,1443,985,1298
+147,ul. Chrobrego - ul. Popularna,52.2055396,20.9162768,2024,nie,3,2021,1964,2069
+148,ul. Władysława Jagiełły - ul. Traktorzystów - ul. Wojciechowskiego,52.196454,20.8826641,2024,nie,3,1629,1224,1543
+149,al. 4 Czerwca 1989 r. - ul. Ryżowa,52.195032,20.9101143,2025,tak,4,4083,3485,4437
+150,al. Krakowska - ul. Szyszkowa,52.1713874,20.9387365,2025,tak,4,4562,3037,4413
+151,ul. Kasprowicza - ul. Sacharowa,52.2770844,20.9595992,2025,nie,3,1072,645,955
+152,ul. Krasińskiego - ul. Czarnieckiego,52.2703431,20.991461,2025,nie,3,1163,918,1379
+153,ul. Naczelnikowska - ul. Księcia Ziemowita,52.2625493,21.0604512,2025,nie,3,1352,834,1356
+154,ul. Płaskowickiej - ul. Roentgena,52.1427296,21.0246099,2025,nie,4,1700,1635,1842
+155,ul. Płocka - ul. Żytnia,52.238747,20.9656171,2025,nie,4,1048,715,983
+156,ul. Puławska - ul. Jagielska,52.1156468,21.0186202,2025,nie,2,2740,1764,1904
+157,ul. Radzymińska - ul. Naczelnikowska,52.2636992,21.0563006,2025,nie,3,1288,956,1341
+158,ul. Rozwadowskiego - ul. Przecławska,52.2694678,21.0711443,2025,nie,3,1664,1417,1943
+159,ul. Światowida - ul. Myśliborska,52.316801,20.9607621,2025,tak,4,1988,1483,2164
+160,ul. Szyszkowa 4,52.1717379,20.9369868,2025,nie,3,1308,1219,1418
+161,ul. Wałbrzyska - ul. Dominikańska,52.1735048,21.0369152,2025,nie,4,990,609,823
+162,ul. Zabraniecka - ul. Kijowska,52.2618412,21.0649824,2025,tak,3,1418,926,1355
+163,ul. Żelazna - ul. Nowolipie,52.2411128,20.9859966,2025,nie,3,1217,880,1127
+164,ul. Żeromskiego - ul. Sacharowa,52.2757955,20.9590253,2025,nie,4,1984,1534,1900
+165,ul. 1 Praskiego Pułku 31,52.2486836,21.2234799,2025,nie,2,1312,793,1314
+166,al. Krakowska - ul. Cyprysowa,52.1793515,20.9473323,2025,tak,4,3674,2619,3797
+167,al. Krakowska - ul. Malownicza,52.1768144,20.9447085,2025,tak,4,3735,2347,3571
+168,ul. Filtrowa - ul. Krzywickiego,52.2189525,20.9998112,2025,nie,4,1329,857,1312
+169,ul. Karczunkowska - ul. Gogolińska,52.1109784,20.9897031,2025,nie,4,1708,1167,1909
+170,ul. Karczunkowska - ul. Nawłocka,52.1097253,20.9977686,2025,nie,4,1655,1166,1837
+171,ul. Koszykowa - ul. E. Plater - ul. Noakowskiego,52.2228343,21.0085927,2025,nie,3,951,1037,1300
+172,ul. Nowowiejska - ul. Krzywickiego,52.2203187,21.0000886,2025,nie,3,1235,732,1146
+173,ul. Relaksowa - ul. Rosnowskiego,52.130228,21.0779987,2025,tak,3,1761,637,1417
+174,ul. Wał Miedzeszyński - ul. Trakt Lubelski,52.1729624,21.1542298,2025,nie,3,3866,2838,3706
+175,al. Wilanowska - ul. Modzelewskiego,52.179866,21.0140483,2025,tak,4,2434,1921,2496
+176,ul. E. Plater - ul. Twarda,52.2351228,21.0015843,2025,nie,3,785,765,960
+177,ul. Górczewska - ul. Płocka,52.2372189,20.9652618,2025,tak,4,2501,2142,2861
+178,ul. Grzybowska - ul. Graniczna - ul. Królewska - pl. Grzybowski,52.2373194,21.0032836,2025,tak,4,1378,1350,1718
+179,ul. Okrzei - ul. Jagiellońska,52.2513274,21.0355853,2025,tak,3,944,995,1566
+180,ul. Okrzei - ul. Sierakowskiego,52.2498301,21.032204,2025,tak,3,739,726,882
+182,ul. Augustówka - ul. Antoniewska,52.1946451,21.0882125,2025,nie,3,369,198,427
+183,ul. Żeromskiego - ul. Makuszyńskiego,52.2759809,20.9567301,2025,tak,4,1238,984,1332
+184,ul. Żeromskiego - al. Zjednoczenia - ul. Jarzębskiego,52.2769844,20.9477415,2025,tak,4,1780,1468,1778
+185,ul. Żeromskiego - ul. Przybyszewskiego,52.2776328,20.9420114,2025,tak,4,1436,1153,1479
+186,al. Komisji Edukacji Narodowej - ul. Ciszewskiego,52.1537039,21.0387726,2025,tak,4,2950,2374,3013
+187,al. gen. Chruściela 'Montera' - ul. Kadrowa - ul. Republikańska - al. Sztandarów,52.2646473,21.1697303,2025,nie,4,1111,855,1129
+188,al. gen. Chruściela 'Montera' - ul. Paderewskiego,52.2597853,21.1624369,2025,nie,3,905,870,1094
+189,al. gen. Chruściela 'Montera' - ul. Strażacka,52.2586859,21.1609246,2025,nie,3,809,885,1081
+190,al. gen. Chruściela 'Montera' - ul. Cyrulików,52.2574548,21.1587679,2025,nie,3,1223,1247,1524
+191,ul. Cyrulików - ul. Marsa,52.2574985,21.1565575,2025,nie,3,1074,1068,1247
+192,ul. Marsa - ul. Ilskiego,52.256027,21.1565727,2025,nie,4,930,856,991
+193,ul. Marsa - ul. Płatnersa - ul. Suflerska,52.2550421,21.1552523,2025,nie,4,810,652,820
+194,ul. Strażacka - ul. Zesłańców Polskich,52.2608001,21.1513231,2025,nie,4,1047,1024,1355
+195,ul. Senatorska - ul. Bielańska - ul. Wierzbowa,52.2438183,21.0080118,2025,nie,3,1673,1683,1813
+196,ul. Dolina Służewiecka - al. Wilanowska - al. gen. Sikorskiego,52.1751672,21.0442471,2025,tak,4,6798,5448,6683
+197,ul. Armii Krajowej 89 (Wesoła),52.2499338,21.2370784,2025,nie,2,746,343,736
+198,ul. Puławska - ul. Rtm. W. Pileckiego,52.1554766,21.0173363,2025,nie,1,325,258,401
+199,ul. Domaniewska - ul. Postępu,52.1832915,20.9976244,2025,tak,4,2453,1867,1717
+200,ul. Domaniewska - ul. Suwak,52.1831827,20.9886622,2025,nie,3,790,390,892
+201,ul. Krucza - ul. Nowogrodzka,52.2297995,21.0168911,2025,tak,3,751,914,871
+202,ul. Krucza - ul. Wilcza,52.2255903,21.0190583,2025,tak,3,820,893,1069
+203,ul. Krucza - ul. Wspólna,52.2279562,21.0178191,2025,tak,4,802,739,1025
+204,ul. Pawińskiego - ul. Pruszkowska,52.2025816,20.9742506,2025,nie,3,884,786,718
+205,al. Reymonta 7,52.2730139,20.93485,2025,nie dotyczy,0,132,89,172
+206,ul. Boremlowska 6/12,52.2469463,21.10849,2025,nie dotyczy,2,87,35,69
+207,ul. Boremlowska - ul. Byczyńska,52.247189,21.1073132,2025,nie,4,119,50,100
+208,ul. Boremlowska - ul. Lubieszowska,52.2467691,21.1090739,2025,nie,4,136,52,86
+209,ul. Mieszka I 7,52.2671706,21.0696752,2025,nie,2,270,55,154
+210,ul. Płochocińska 91,52.3353659,21.0295266,2025,nie,2,1419,1447,1598
+211,ul. Płochocińska 96,52.336768,21.0293041,2025,nie,2,1372,1383,1559
+212,ul. Kołowa - ul. Gościeradowska,52.2735091,21.044447,2025,nie,4,578,,717
+213,al. gen. W. Andersa - ul. Nowolipki,52.2474115,20.9991627,2025,nie,3,1232,1237,1414
+214,ul. Estrady - ul. Wólczyńska,52.2997755,20.8816381,2025,nie,3,1594,1191,1727
+215,ul. Borzymowska - ul. Korzona - ul. Trocka,52.2765028,21.0516357,2025,nie,4,1072,660,961
+216,ul. Samarytanka 11A,52.2800916,21.0576828,2025,nie,3,261,93,198
+217,ul. Samarytanka - ul. Jórskiego,52.2799279,21.0572971,2025,nie,3,745,447,783
+218,ul. Samarytanka - ul. Łokietka - ul. Krośniewicka,52.2806425,21.0616948,2025,nie,4,610,233,467
+11E,ul. Strażacka - ul. Żołnierska (E),52.26025,21.14366,2023,nie,3,1152,1234,1530
+219,ul. Jana Pawła II - ul. Jodłowa (Wesoła),52.21726395,21.2252025,2026,NIE,4,917,543,934
+220,ul. Jana Pawła II - ul. Diamentowa (Wesoła),52.21669894,21.2275642,2026,NIE,4,923,546,996
+221,ul. Jana Pawła II - ul. Fabryczna (Wesoła),52.21657596,21.2300566,2026,NIE,4,849,568,980
+222,ul. Jana Pawła II - ul. Jeździecka (Wesoła),52.21625387,21.2365849,2026,NIE,3,827,508,879
+223,ul. Puławska - ul. Domaniewska,52.18346418,21.0235491,2026,TAK,4,3765,2523,3734
+224,ul. Bonifaterska - ul. Franciszkańska,52.251836,21.0021206,2026,TAK,4,1279,1047,1499
+225,ul. Bonifaterska - ul. Świętojerska,52.25017669,21.004029,2026,TAK,4,1307,1311,1468
+226,ul. Grochowska - ul. Majdańska,52.24428816,21.0930171,2026,NIE,3,2236,1740,2334
+227,ul. Klasyków - ul. Krokwi,52.33472628,20.9723554,2026,NIE,3,1762,928,1715
+228,ul. S. Batorego,52.21100545,21.0095781,2026,NIE,2,1052,871,1005
+229,ul. J.P. Woronicza - ul. Spartańska,52.18888766,20.9956024,2026,TAK,3,1509,794,1467
+230,ul. Poleczki - ul. Taneczna,52.15344676,21.014899,2026,TAK,4,2302,1218,2086
+231,ul. Poleczki - ul. Osmańska,52.1563743,20.994686,2026,TAK,3,2074,967,1935
+232,al. Niepodległości - ul. A. J. Madalińskiego,52.20329533,21.01009,2026,TAK,4,2864,2510,3117
+233,ul. Górczewska - ul. Deotymy,52.2386683,20.948536,2026,TAK,4,3498,2766,3827
+234,ul. Rozwadowskiego - ul. Kraśnicka,52.27412009,21.066889,2026,NIE,4,1585,1700,2067
+235,ul. Armii Krajowej - ul. S. Żółkiewskiego (Wesoła),52.2495616,21.24407,2026,NIE,4,687,407,737
+236,ul. Zabraniecka - ul. Utrata,52.26068149,21.088453,2026,NIE,3,1490,1183,1810
+237,ul. Puławska - Dolina Służewiecka - ul. Rzymowskiego,52.16654514,21.01756,2026,NIE,4,2289,1628,2039
+238,ul. Zabraniecka - ul. Łubinowa,52.26036592,21.095606,2026,NIE,3,1511,1061,1763
+239,ul. Zabraniecka - pętla autobusowa,52.2601903,21.100154,2026,NIE,3,1412,1052,1733
+240,Trakt Lubelski - ul. Przygodna,52.19806294,21.134992,2026,NIE,3,1279,890,1398
+241,Trakt Lubelski - ul. Zwoleńska,52.19655833,21.136102,2026,NIE,3,1637,1181,1763
+242,ul. Targowa - ul. Kijowska,52.24944849,21.042798,2026,TAK,3,3462,3118,3721
+243,ul. Targowa - ul. Zamoyskiego - al. Zieleniecka,52.24782808,21.047455,2026,TAK,3,4112,3394,4193
+244,ul. Zamoyskiego - ul. Sokola,52.24777553,21.043417,2026,TAK,4,2109,1378,1765
+245,Wybrzeże Szczecińskie - ul. Zamoście - most Świętokrzyski,52.24361866,21.038323,2026,TAK,4,4458,3588,5011
+246,ul. Kijowska - ul.Zabraniecka,52.26183598,21.064977,2026,TAK,3,1372,892,1336
+247,ul. Naczelnikowska - ul. Księcia Ziemowita,52.2625369,21.060438,2026,NIE,3,1279,847,1325
+248,Wał Miedzeszyński - łącznica al. Księcia Józefa Poniatowskiego,52.23530359,21.046232,2026,TAK,3,3293,3367,4398
+249,Rondo Wiatraczna - ul. Wiatraczna,52.24490176,21.084708,2026,NIE,5,2105,1491,1863
+250,Rondo Wiatraczna - al. Waszyngtona,52.24490176,21.084708,2026,NIE,5,1374,1248,1654
+251,Rondo Wiatraczna - al. Stanów Zjednoczonych,52.24490176,21.084708,2026,NIE,5,1499,1503,1902
+252,Rondo Wiatraczna - pętla autobusowa,52.24490176,21.084708,2026,NIE,5,1207,1213,1572
+253,Rondo Wiatraczna - ul. Grochowska,52.24490176,21.084708,2026,NIE,5,2329,1809,2322
+254,Rondo Wiatraczna - ul. Zakole,52.24490176,21.084708,2026,NIE,5,1460,940,1105
+255,ul. Górczewska - al. Prymasa Tysiąclecia,52.23796272,20.956053,2026,TAK,4,4273,3546,4590
+256,ul. Wrocławska - ul. Kaden-Bandrowskiego,52.25027983,20.92263,2026,NIE,4,875,728,1080
+257,ul. Bohaterów - ul. Ołówkowa,52.33883532,20.992687,2026,NIE,3,1127,513,968
+260,ul. Marszałkowska,52.23439,21.009,2026,TAK,2,2003,2304,2529
+266,ul. Złota,52.23292,21.01156,2026,NIE,2,12,17,7
+267,ul. Zgoda - ul. Chmielna,52.23251,21.0149,2026,NIE,2,42,18,21
+268,ul. Świderska - ul. Ćmielowska,52.317045,20.9503348,2026,TAK,3,1111,693,1265
+269,ul. Afrykańska - ul. Arabska,52.2225694,21.0711316,2026,NIE,3,652,364,520
+270,ul. Afrykańska - ul. Egipska,52.2249593,21.0711511,2026,TAK,4,1847,1062,1793
+271,ul. Afrykańska - ul. Wał Miedzeszyński,52.221584,21.0710778,2026,TAK,3,4823,4340,5501
+272,ul. Ateńska - ul. Egipska,52.2258452,21.0677197,2026,TAK,3,1545,890,1503
+273,ul. Wał Miedzeszyński - ul. Wersalska,52.2233858,21.0597722,2026,TAK,3,4181,4183,5246
+274,ul. Wersalska - ul. Paryska - ul. Brukselska,52.2260783,21.0597026,2026,NIE,4,1015,422,712
+275,ul. Conrada - ul. Kwitnąca,52.2770393,20.9231257,2026,TAK,4,1433,1256,1668
+276,ul. Świętokrzyska - ul. Nowy Świat,52.2370454,21.0179277,2026,TAK,4,1403,1574,1720
+277,ul. Odlewnicza 8,52.3054604,21.0166977,2026,NIE,2,759,661,756
+278,Al. Jerozolimskie - ul. Ryżowa,52.1858559,20.9046817,2026,TAK,4,3189,2974,3500
+279,ul. Krakowskie Przedmieście,52.24607723,21.013495,2026,NIE,2,27,38,51
+280,ul. Grójecka - ul. Dickensa,52.2057843,20.9719825,2026,TAK,4,2982,2313,3145
+281,ul. Słowackiego - ul. Włościańska,52.272187,20.9701679,2026,TAK,3,3013,2256,3203
+282,Al. Waszyngtona - ul. Międzyborska,52.2430561,21.0757184,2026,TAK,3,1431,1239,1710
+283,ul. Mickiewicza - Pl. Inwalidów,52.2648389,20.9899583,2026,TAK,4,1523,822,1248
+284,ul. Mickiewicza - ul. Zajączka,52.2618117,20.9929674,2026,TAK,3,1880,1150,1632
+285,ul. Przy Agorze - ul. Wrzeciono,52.2908715,20.9362952,2026,NIE,4,889,614,950
+286,ul. Stryjeńskich - ul. Wełniana - ul. Rybałtów - ul. Wąwozowa,52.131251,21.0559014,2026,NIE,4,1162,774,1126
+287,ul. Świderska - ul. Porajów,52.3130257,20.9575479,2026,TAK,4,1078,687,1151
+288,ul. gen. Bora-Komorowskiego - Al. gen. Wieniawy-Długoszewskiego (SE),52.2217859,21.1047343,2026,TAK,3,1648,1147,1996
+289,ul. gen. Bora-Komorowskiego - Al. gen. Wieniawy-Długoszewskiego (NW),52.2220846,21.1038858,2026,TAK,3,2323,1501,2285
+290,ul. Polska - ul. Marzycieli,52.2069234,21.0745159,2026,NIE,3,462,175,361
+291,ul. Mehoffera - ul. Świderska,52.3208871,20.9418355,2026,NIE,3,946,526,1056

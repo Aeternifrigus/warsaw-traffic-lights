@@ -43,3 +43,41 @@ Registered cars are not used to set traffic. Most registered cars aren't on the 
 The agent is one small network shared by all junctions (policy.py), trained by evolution strategies on total city delay. It starts by following the fixed plan and learns when to leave it.
 
 Counts: https://zdm.waw.pl/wp-content/uploads/2018/05/APR_ZDM_2019.pdf . Map data (c) OpenStreetMap contributors, ODbL.
+
+# Rush hours on the real map (`real/`, `live/`)
+
+The streets and traffic that the whole-day simulation is built on. It uses the full main-road network from OpenStreetMap and runs every bus and tram trip from the ZTM timetable through simulated car traffic. The junction model above and its results are unchanged.
+
+- **Streets:** 2,830 km of one-way road pieces (tertiary and larger), with lanes, speed limits, bus lanes, 991 banned turns and 1,058 junctions with lights.
+- **Timetable:** Tuesday 12 January 2027: 24,840 bus trips, 5,801 tram trips, 875,060 stop times. The full list is `results/timetable_20270112.csv.gz`.
+- **Simulated:** 06:00-09:00 and 15:00-18:00, second by second. Buses queue with cars unless the street has a bus lane, wait at lights, never leave a stop early, and pass their delay on to the vehicle's next trip.
+
+| | Morning | Evening |
+|---|---|---|
+| Cars setting off in the busiest hour | 168,246 | 172,960 |
+| Bus / tram trips | 5,377 / 1,320 | 5,544 / 1,429 |
+| Counted cars that get through | 97% | 96% |
+| Typical error at a counter (fitted, so expected) | 2.8% | 3.1% |
+| Bus stop calls less than 3 min late | 91% | 91% |
+| Car speed within 5 km of the centre | 35 km/h | 34 km/h |
+
+Limits:
+
+- It is not live traffic. Car numbers come from the 2023 counts, as above.
+- Traffic on uncounted streets is a rough estimate; the errors are listed above.
+- This rush-hour version is too fast: TomTom gives 24.5 km/h for the centre at peak. Real buses will be later than here.
+- Light timings are assumed. A car blocked for 20 seconds by a full street squeezes in, as in other queue models; without that the city can lock up.
+- 27% of bus distance is on small streets that carry no modelled cars. Buses average 25 km/h there between stops.
+- Left out: metro, trains, passengers, crashes, trams blocking each other.
+
+Run:
+
+    python -m real.fetch                 # downloads about 100 MB into data/raw
+    python -m real.streets
+    python -m real.timetable 20270112    # any day the feed covers, about a month ahead
+    python -m real.simulate AM           # and PM, about a minute each
+    python -m real.export map            # and AM, PM
+    python -m http.server -d live
+    python -m real.validate hidden AM 0  # folds 0 to 5; or: buses AM
+
+Timetable: Zarzad Transportu Miejskiego w Warszawie, GTFS by Mikolaj Kuranowski (mkuran.pl/gtfs). Streets and bus shapes (c) OpenStreetMap contributors, ODbL.

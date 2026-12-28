@@ -1,0 +1,25 @@
+{
+ "cars_started_in_hour": 168246,
+ "cars_total": 449717,
+ "still_driving_at_end": 44488,
+ "counted_flow_total": 0.968,
+ "counted_flow_median_error": 0.028,
+ "speed_all_kmh": 42.8,
+ "speed_centre_5km_kmh": 35.2,
+ "squeezed": 4529,
+ "bus_trips": 5377,
+ "tram_trips": 1320,
+ "max_on_road": 45348,
+ "bus": {
+  "stop_calls": 43069,
+  "median_late_min": -0.3,
+  "p90_late_min": 2.0,
+  "within_3_min": 0.914
+ },
+ "tram": {
+  "stop_calls": 11968,
+  "median_late_min": -0.1,
+  "p90_late_min": 1.4,
+  "within_3_min": 0.978
+ }
+}
