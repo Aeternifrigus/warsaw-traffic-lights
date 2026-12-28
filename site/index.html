@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Warsaw traffic lights</title>
+<meta name="claude:search" content="A project website about simulated traffic lights in Warsaw. A large moving map shows every bus and tram with its line number, plus cars and jams, over 24 hours. Plan a trip from one place to another by car, bus or tram and watch it run. Search a line or stop, click a bus for its stops and delay, and read charts of how a learning agent compares with textbook lights. Yellow header, white sections, like a live bus tracker with a research report.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="24 simulated hours in Warsaw: every bus and tram by number, 2.5 million car trips, and a learning agent running the traffic lights.">
+<meta property="og:title" content="Can a learning agent run Warsaw's traffic lights?">
+<meta property="og:description" content="Every bus and tram by number, 2.5 million car trips, and what happened when an agent took over the lights.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffcf0d'/%3E%3Cg fill='%23161616'%3E%3Ccircle cx='16' cy='7' r='4'/%3E%3Ccircle cx='16' cy='16' r='4'/%3E%3Ccircle cx='16' cy='25' r='4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+  <a class="brand" href="#top">Warsaw traffic lights</a>
+  <a href="#map">Live map</a><a href="#map" id="triplink">Trip planner</a><a href="#lines">Lines</a><a href="#results">Results</a><a href="#how">How it works</a><a href="#stress">Stress tests</a><a href="#story">Story</a><a href="#limits">Limits</a><a href="#run">Run it</a>
+</div></nav>
+
+<header id="top"><div class="wrap hero">
+  <h1>Can a learning agent run Warsaw's traffic lights?</h1>
+  <div>
+    <p class="lead">Usually a little better than textbook lights. Then, on one day in 36, it jammed the whole city. Watch a simulated day below, with every bus and tram under its own number.</p>
+    <p>By <a href="https://aeternifrigus.xyz">Aeternifrigus</a> (<a href="https://github.com/Aeternifrigus">GitHub</a>), <a href="https://github.com/ncr0z">ncr0z</a> and <a href="https://github.com/cryptypus">cryptypus</a>. A simulation, not a live feed.</p>
+  </div>
+</div></header>
+
+<main>
+<section id="map" aria-label="Moving map of Warsaw">
+  <div class="tools">
+    <div class="group" role="group" aria-label="Traffic lights"><button id="fx" aria-pressed="false">Textbook lights</button><button id="rl" aria-pressed="true">Agent lights</button></div>
+    <label><input type="checkbox" id="art"> Busier day <i class="art"></i></label>
+    <span class="gap"></span>
+    <label><input type="checkbox" id="lb" checked> Buses <i class="bus"></i></label>
+    <label><input type="checkbox" id="lt" checked> Trams <i class="tram"></i></label>
+    <label><input type="checkbox" id="lc" checked> Cars <i class="car"></i></label>
+    <label><input type="checkbox" id="lj" checked> Slow streets <i class="slow"></i></label>
+  </div>
+  <div id="box">
+    <canvas id="base" aria-hidden="true"></canvas>
+    <canvas id="cv" tabindex="0" role="img" aria-label="Map of Warsaw with numbered buses and trams, and cars. Arrow keys move it, plus and minus zoom."></canvas>
+    <div id="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button><button id="home" aria-label="Back to the first view" title="Back to the first view">⌂</button><button id="full" aria-label="Fill the window" aria-pressed="false">⛶</button></div>
+    <p id="msg" role="status">Loading the map</p>
+    <p id="tip" hidden></p>
+    <span id="att">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ZTM Warszawa</span>
+  </div>
+  <aside>
+    <div class="group" id="tabs" role="group" aria-label="Panel"><button id="tablook" aria-pressed="true">Look around</button><button id="tabtrip" aria-pressed="false">Plan a trip</button></div>
+    <div id="look">
+    <label for="find">Find a line or stop</label>
+    <input id="find" type="search" placeholder="175 or Centrum" autocomplete="off">
+    <div id="hits"></div>
+    <dl>
+      <div><dt>buses out</dt><dd id="nb">–</dd></div><div><dt>trams out</dt><dd id="nt">–</dd></div>
+      <div><dt>cars driving, about</dt><dd id="nc">–</dd></div><div><dt>buses over 3 min late</dt><dd id="nl">–</dd></div>
+    </dl>
+    <div id="info"></div>
+    </div>
+    <form id="trip" hidden autocomplete="off">
+      <label for="examples">Example trips</label><select id="examples"></select>
+      <label for="from">From</label><div class="end"><input id="from" type="search" list="stopnames" placeholder="A stop, such as Centrum"><button type="button" id="pickfrom" aria-pressed="false">On map</button></div>
+      <label for="to">To</label><div class="end"><input id="to" type="search" list="stopnames" placeholder="A stop, such as Wilanów"><button type="button" id="pickto" aria-pressed="false">On map</button></div>
+      <datalist id="stopnames"></datalist>
+      <div class="end"><label for="leave">Leave at</label><input id="leave" type="time" value="08:00"><button type="button" id="swap">Swap</button></div>
+      <details><summary>Car costs</summary><div class="costs">
+        <label for="l100">Litres per 100 km</label><input id="l100" type="number" min="1" max="40" step="0.1" value="6.5">
+        <label for="fuelprice">Fuel, PLN per litre</label><input id="fuelprice" type="number" min="0" max="50" step="0.01" value="5.89">
+        <label for="park">Parking and walking, min</label><input id="park" type="number" min="0" max="120" step="1" value="5"></div></details>
+      <button id="gotrip">Run the trip</button>
+      <p id="tripsay" role="status"></p>
+      <div id="options"></div>
+      <ol id="steps"></ol>
+      <p class="fine">All times are simulated for Tuesday 12 January 2027. Metro and trains are not included, so real trips can be faster. Walking is estimated. Car cost is fuel only, without parking fees.</p>
+    </form>
+  </aside>
+  <div class="bar">
+    <button id="play">Pause</button><output id="clock">07:30</output>
+    <input id="time" type="range" min="0" max="86340" value="12600" step="60" aria-label="Time of day">
+    <div class="group" id="sp" role="group" aria-label="Speed"></div>
+  </div>
+</section>
+<p class="wrap note">The numbers are the lines in the timetable. An orange edge means over 3 minutes late. Where vehicles crowd together some shrink to dots, so zoom in to number them all. Car dots are 1.5% of the cars. Scroll or double-click to zoom and drag to move. Street and stop names appear as you get closer.</p>
+
+<section id="figures"><div class="wrap facts">
+  <div><b>2.5 million</b><span>car trips in a simulated day</span></div>
+  <div><b id="trips">30,554</b><span>bus and tram trips from the timetable of Tuesday 12 January 2027</span></div>
+  <div><b>1,058</b><span>junctions with traffic lights</span></div>
+  <div><b>6.5%</b><span>less delay with the agent, over 30 ordinary exam days</span></div>
+</div></section>
+
+<section id="lines"><div class="wrap">
+  <div class="head"><h2>Pick a line and find it on the map</h2>
+    <div><label for="filter">Filter lines</label><input id="filter" type="search" placeholder="5, N or L" autocomplete="off"></div></div>
+  <div id="chips"></div>
+</div></section>
+
+<section id="results" class="tint"><div class="wrap">
+  <div class="head"><h2>Better on most days, and a disaster on one</h2>
+    <div class="group" role="group" aria-label="Kind of day"><button id="ord" aria-pressed="true">Ordinary</button><button id="busy" aria-pressed="false">Busier</button></div></div>
+  <p class="lead" id="verdict"></p>
+  <div class="charts">
+    <figure><h3>Delay saved by the agent, each day a bar</h3><svg id="daychart" role="img" aria-label="Bars showing the share of delay saved on each of 36 days"></svg>
+      <figcaption>Sorted from best to worst. Blue saves delay, orange adds it. Bars past the bottom edge are cut and labelled.</figcaption></figure>
+    <figure><h3>Seconds lost per car, by hour of setting off</h3><svg id="hourchart" role="img" aria-label="Delay per car by hour, textbook lights and agent"></svg>
+      <figcaption>Average of all 36 days.</figcaption></figure>
+  </div>
+  <div class="scroll"><table id="examtable"><thead><tr><th class="name">Days</th><th>Textbook</th><th>Agent</th><th>Saved in total</th><th>95% range</th><th>Middle day</th><th>Worst day</th></tr></thead><tbody></tbody></table></div>
+  <p>The 30 exam days were run once, after the code and the agent were frozen. The other 6 were picked for the stress tests before anyone knew how they would go. One of them was the collapse, so they are counted here too. A busier day has 10% more cars and a stadium night.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How the agent decides</h2>
+  <ol class="steps">
+    <li><h3>Start from a textbook plan</h3><p>Every junction gets a standard timed programme for each part of the day. Warsaw's real light plans are not public.</p></li>
+    <li><h3>Let the agent bend it</h3><p>The programme stays the clock. The agent may end a green early or late, for example when nobody is waiting.</p></li>
+    <li><h3>Try, and judge the neighbours</h3><p>Each light tries several behaviours in the simulation. It is scored on queues in the streets around it, so pushing a jam next door doesn't pay.</p></li>
+    <li><h3>Test on unseen days</h3><p>Practice used weather from 2023 and 2024. The exam used 2025, with other trips and other crashes.</p></li>
+  </ol>
+</div></section>
+
+<section id="stress" class="tint"><div class="wrap">
+  <h2>The collapse is not a fluke of one setting</h2>
+  <p class="lead">Six days were run again with one assumption changed at a time. In 13 of 16 cases the agent's worst day at least doubled the delay.</p>
+  <div class="scroll"><table id="stresstable"><thead><tr><th class="name" rowspan="2">What changed</th><th colspan="2">Ordinary day</th><th colspan="2">10% more cars</th></tr><tr><th>Middle day</th><th>Worst day</th><th>Middle day</th><th>Worst day</th></tr></thead><tbody></tbody></table></div>
+  <p>Middle day is the delay saved. Worst day is the agent's delay as a multiple of textbook lights. With one detector in five dead, the agent loses even on the middle day.</p>
+</div></section>
+
+<section id="story"><div class="wrap">
+  <h2>From 69 junctions to a whole city</h2>
+  <ol class="story">
+    <li><h3>A hand-made map</h3><p>69 junctions and one rush hour. The agent won all 160 test hours, but cars drove too fast compared with the real centre.</p></li>
+    <li><h3>The real streets</h3><p>2,830 km of streets from OpenStreetMap, with lanes, banned turns, bus lanes and every bus and tram in the timetable.</p></li>
+    <li><h3>A whole day</h3><p>24 hours with rain, snow, crashes, broken detectors and drivers who follow sat-navs.</p></li>
+    <li><h3>Newer traffic counts</h3><p>A light plan tuned on 2019 traffic made delay about 4 times as large on 2023 traffic. So the simulation moved to the 2023 counts.</p></li>
+    <li class="bad"><h3>The day it broke</h3><p>On day 31004, an easy one for textbook lights, the agent let the city jam solid. Five ways of holding cars back were tried. All made things worse.</p></li>
+  </ol>
+</div></section>
+
+<section id="limits" class="tint"><div class="wrap">
+  <h2>What is real, and what is a guess</h2>
+  <div class="three">
+    <div><h3>Measured</h3><ul><li>Car counts at 124 points in 2023</li><li>Streets, lanes, banned turns and light positions</li><li>The bus and tram timetable</li><li>Hourly weather</li></ul></div>
+    <div><h3>Estimated</h3><ul><li>Where drivers go, and all traffic on uncounted streets</li><li>At 158 junctions the model never saw, it is typically 33 to 34% off at rush hour</li><li>Car speed in the centre was matched by hand to TomTom's figure</li></ul></div>
+    <div><h3>Assumed or left out</h3><ul><li>Half of drivers pick the quickest route as they leave</li><li>1 detector in 20 is dead</li><li>No metro, and trams don't block each other</li><li>Nobody stays home because of a jam, which makes collapses worse than in reality</li></ul></div>
+  </div>
+</div></section>
+
+<section id="run"><div class="wrap two">
+  <div><h2>Run it yourself</h2><p>You need Python and the project folder. The first command installs the packages. The second rebuilds the results table from the saved days. The last two rebuild this website and open it at localhost:8000.</p></div>
+  <div class="code"><button id="copy">Copy</button><pre id="cmd">pip install -r requirements.txt
+python -m real.compare_day table
+python make_site.py
+python -m http.server -d site</pre></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Car counts: <a href="https://zdm.waw.pl/dzialania/badania-i-analizy/analiza-ruchu-na-drogach/analiza-ruchu-na-drogach-2023/">Zarząd Dróg Miejskich, 2023</a>. Timetable: Zarząd Transportu Miejskiego w Warszawie, GTFS by <a href="https://mkuran.pl/gtfs/">Mikołaj Kuranowski</a>. Streets: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Weather: <a href="https://open-meteo.com/">Open-Meteo</a>.</p>
+</div></footer>
+<script src="map.js"></script>
+<script src="trip.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

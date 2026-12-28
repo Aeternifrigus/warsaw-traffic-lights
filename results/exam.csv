@@ -1,0 +1,5 @@
+set,traffic,against,days,before,after,together,together_low,together_high,average_day,average_day_low,average_day_high,median_day,better_on,worst_day,best_day
+exam,ordinary,textbook,30.0,331.4513,309.9851,0.0648,0.0288,0.1268,0.065,0.0334,0.0966,0.0566,27.0,-0.0682,0.4428
+exam,artificial,textbook,30.0,836.2951,808.5424,0.0332,-0.0054,0.0622,0.0232,-0.0154,0.0618,0.0389,25.0,-0.4616,0.174
+exam and later days,ordinary,textbook,36.0,327.6643,320.6598,0.0214,-0.0981,0.1025,-0.0217,-0.206,0.1625,0.0566,32.0,-3.0603,0.4428
+exam and later days,artificial,textbook,36.0,843.17,846.459,-0.0039,-0.1338,0.0559,-0.1042,-0.3859,0.1776,0.0374,30.0,-4.7676,0.174

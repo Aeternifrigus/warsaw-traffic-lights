@@ -1,0 +1,17 @@
+assumption,traffic,days,textbook,agent,agent_vs_textbook,median_day,worst_day,days_agent_beats_textbook
+as assumed,ordinary,6,308.7,374.0,-0.212,0.066,-3.06,5
+as assumed,10% more,6,877.5,1036.0,-0.181,0.037,-4.768,5
+30% of drivers use sat-navs,ordinary,6,323.0,448.5,-0.388,0.072,-4.867,5
+30% of drivers use sat-navs,10% more,6,1369.3,1569.5,-0.146,0.044,-2.662,5
+70% of drivers use sat-navs,ordinary,6,290.3,300.3,-0.034,0.082,-1.167,5
+70% of drivers use sat-navs,10% more,6,699.3,828.2,-0.184,0.038,-3.966,4
+twice as many crashes block a lane,ordinary,6,308.8,290.5,0.059,0.054,-0.002,4
+twice as many crashes block a lane,10% more,6,899.4,898.5,0.001,0.017,-0.125,4
+one detector in five is dead,ordinary,6,308.7,370.7,-0.201,-0.038,-2.442,2
+one detector in five is dead,10% more,6,877.5,1102.7,-0.257,-0.015,-4.863,0
+cars drive 10% slower,ordinary,6,332.4,388.3,-0.168,0.08,-3.167,4
+cars drive 10% slower,10% more,6,852.0,1074.2,-0.261,-0.004,-4.416,2
+lights start at other times,ordinary,6,312.4,401.6,-0.286,0.057,-3.786,5
+lights start at other times,10% more,6,850.1,999.3,-0.176,0.077,-4.727,5
+lights take 10% longer per round,ordinary,6,322.5,313.5,0.028,0.078,-0.458,5
+lights take 10% longer per round,10% more,6,873.2,964.2,-0.104,0.031,-2.072,5
